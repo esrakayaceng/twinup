@@ -113,12 +113,11 @@ TwinUp API, RESTful mimari prensiplerine uygun olarak geliştirilmiştir. Tüm i
  Kimlik Doğrulama:
  API'ye erişmek için Authorization: Bearer <JWT_TOKEN> başlığı gereklidir. Token, /auth/login endpoint'inden alınır.
  API Endpointleri:
-Method	Endpoint	                 Açıklama	                                                                              Erişim
-POST	  /api/v1/auth/login	      Kullanıcı kimlik doğrulaması yapar ve JWT Access Token üretir.	                        Public
-POST	  /api/v1/auth/refresh	    Mevcut Refresh Token kullanılarak yeni Access Token üretir.	                            Public
-GET	    /api/v1/analytics/stats   ClickHouse üzerinde tutulan verilerden genel istatistikleri döndürür.                  	Protected
-POST	  /api/v1/analytics/query	  Kullanıcının gönderdiği analitik sorguları çalıştırır ve sonuçlarını döndürür.        	Protected
-GET	    /api/v1/ai/projection	    Python AI servisi tarafından üretilen gelecek projeksiyonlarını döndürür.	              Protected
+Method	Endpoint	                                           Açıklama	                                                  Erişim
+POST	  /api/v1/auth/login	      Kullanıcı kimlik doğrulaması yapar ve JWT Access Token üretir.	                    Public
+POST	  /api/v1/auth/refresh	    Mevcut Refresh Token kullanılarak yeni Access Token üretir.	                    Public
+GET	  /api/v1/analytics/stats   ClickHouse üzerinde tutulan verilerden genel istatistikleri döndürür.                  	Protected
+GET	  /api/ai/projection/density	    Python AI servisi tarafından üretilen gelecek projeksiyonlarını döndürür.	          Protected
 
 
 -Bağımlılıklar
